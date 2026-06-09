@@ -1,0 +1,197 @@
+call_id,generated_at,summary,character_count,is_valid,generation_model,evaluator_model,evaluation_profile,evaluation_score,evaluation_verdict
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,2026-06-09T10:14:00.323758+00:00,"Caller: [AGENT_1D65E91F44], insurance agent handling vehicle claim, outbound
+
+Subject:
+Repair approval and payment/courtesy car arrangements for claim [CLAIM_REFERENCE_28D0CC53E6]
+
+Executive Summary:
+[AGENT_1D65E91F44] called [CUSTOMER_5D8BAD3E33] from [ORGANIZATION_835AB6E045] about the vehicle claim and advised repair costs have been approved.
+- Approved repair amount is €2,340.
+- [CUSTOMER_5D8BAD3E33] chose for payment to be made directly to the garage once repairs are complete.
+- Repair estimate allows for 3 days.
+- Email on file [EMAIL_428D5656B8] was stated to be correct; agent said a confirmation email with details would be sent.
+
+Next Steps:
+[ORGANIZATION_835AB6E045]: Send confirmation email; arrange direct garage payment and courtesy car once repair date is provided.
+Other: [CUSTOMER_5D8BAD3E33] to book repairs and call with the repair date.
+
+Vehicle Damage:
+Vehicle Status: Repair costs approved; repairs not yet booked during call.
+Towage: None
+Car hire: Courtesy car requested for repair period; agent said it can be arranged through a partner once repair date is known.",1094,True,,,,,
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,2026-06-09T10:18:48.602853+00:00,"Caller: [SOLICITOR_D72623D672], solicitor for client, inbound
+
+Subject:
+Update request on [CLAIM_REFERENCE_185AD44580]
+
+Executive Summary:
+[SOLICITOR_D72623D672] called [ORGANIZATION_835AB6E045] about claim [CLAIM_REFERENCE_185AD44580] involving client [NAME_1867EDA5AA]. [AGENT_5EEE551555] advised the medical reports were received on the 28th of December and are under medical assessor review.
+- [SOLICITOR_D72623D672] was told medical review typically takes around 10 working days, with a response expected within the next week or so.
+- Reserve disclosure was requested but [AGENT_5EEE551555] said it could not be disclosed.
+- [SOLICITOR_D72623D672] requested correspondence to a new office address: [ADDRESS_9BE7EDBC37]. [AGENT_5EEE551555] read back [ADDRESS_6A4EA53A79], caller said correct, and the address was updated.
+
+Next Steps:
+[ORGANIZATION_835AB6E045]: Continue medical review and respond when assessment is complete.
+Other: [SOLICITOR_D72623D672] to await response.
+
+Liability Summary:
+[AGENT_5EEE551555] stated liability has been accepted and the claim is progressing.",1083,True,,,,,
+aefce1ed-9f92-563d-be77-4ab3449c18cb,2026-06-09T10:26:06.694746+00:00,"Caller: [REPRESENTATIVE_9DB1AEE24B], representative of the Farrells' insurer, inbound
+
+Subject:
+Insurance position and potential liability for dog bite incident
+
+Executive Summary:
+[REPRESENTATIVE_9DB1AEE24B] called from [ORGANIZATION_40EF98F938] about [CLAIM_REFERENCE_9E1B9D2DDC] after receiving [ORGANIZATION_835AB6E045]'s letter regarding the Farrells' dog.
+- Policyholders [NAME_C5211D1A2C] own the dog involved in the incident dated [OTHER_C4F5A6484F].
+- [ORGANIZATION_40EF98F938] advised the Farrells have a household policy with personal liability cover and no dangerous dog exclusion.
+- The incident was described as [ORGANIZATION_835AB6E045]'s policyholder walking/dog-sitting the Farrells' dog when it bit someone.
+- [REPRESENTATIVE_9DB1AEE24B] was not in a position to admit anything on behalf of their client.
+
+Next Steps:
+[ORGANIZATION_835AB6E045]: Await written confirmation from [ORGANIZATION_40EF98F938].
+Other: [ORGANIZATION_40EF98F938] to speak to the Farrells, then send a letter confirming they are on risk and investigating.
+
+Liability Summary:
+[ORGANIZATION_40EF98F938] said the dog was in [ORGANIZATION_835AB6E045]'s policyholder's care and control and the Farrells were not there. [ORGANIZATION_835AB6E045] said the dog owners may still have some liability, with possible dual insurance or apportionment to be considered.",1346,True,,,,,
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,2026-06-09T10:38:10.247138+00:00,"Caller: [CUSTOMER_4D715C3136], claimant, inbound
+
+Subject:
+Vehicle write-off settlement accepted and payment processed
+
+Executive Summary:
+[CUSTOMER_4D715C3136] called about a settlement offer received for claim [CLAIM_REFERENCE_9A429F3635]. [AGENT_5E330B49BD] verified identity using [DATE_OF_BIRTH_AAC37BABA6] and [ADDRESS_107321272C], discussed the vehicle write-off settlement, and processed payment.
+- Settlement amount was €8,750, described as the assessed pre-accident value with no excess on the policy.
+- [CUSTOMER_4D715C3136] accepted the €8,750 settlement and confirmed waiving the 10-day consideration period.
+- Bank details referenced were [BANK_DETAIL_C99CD47B86], [BANK_DETAIL_8880EB5828], [BANK_DETAIL_5EFB4A75E8].
+- Payment was processed and advised to reach the account within 3 to 5 working days.
+
+Next Steps:
+[ORGANIZATION_835AB6E045]: None
+Other: None
+
+Negotiation Summary:
+€8,750 settlement offer for the vehicle write-off was accepted by [CUSTOMER_4D715C3136]. No counteroffer was made.
+
+Vehicle Damage:
+Vehicle Status: Write-off
+Towage: None
+Car hire: None",1080,True,,,,,
+558b8696-2905-529b-896c-f721eb2e8c66,2026-06-09T10:45:35.659504+00:00,"Caller: [CUSTOMER_AC0A4C1EB2], claimant, inbound
+
+Subject:
+Status update on water damage claim [CLAIM_REFERENCE_90CCC246D4]
+
+Executive Summary:
+[CUSTOMER_AC0A4C1EB2] called [ORGANIZATION_835AB6E045] to check the status of a water damage claim submitted last week, as they had not heard anything since submission.
+- Claim reference provided: [CLAIM_REFERENCE_90CCC246D4].
+- Agent advised the claim was received on the 3rd of January and is currently with the assessor.
+- Assessor is expected to contact the claimant within the next 48 hours to arrange a visit.
+- Agent advised that after the assessor visit, [ORGANIZATION_835AB6E045] aims to make a decision within 5 working days; if approved, payment is usually within 3 to 5 days after that.
+
+Next Steps:
+[ORGANIZATION_835AB6E045]: Assessor to contact [CUSTOMER_AC0A4C1EB2] within 48 hours to arrange a visit.
+Other: [CUSTOMER_AC0A4C1EB2] to await assessor contact.
+
+Property:
+Water damage to the kitchen.",956,True,,,,,
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2026-06-09T10:52:16.470613+00:00,"Caller: [CUSTOMER_C3A9E49507], home insurance claimant, inbound
+
+Subject:
+Burst pipe claim repair scheduling enquiry
+
+Executive Summary:
+[CUSTOMER_C3A9E49507] called [ORGANIZATION_835AB6E045] about when repairs will start on a home insurance burst pipe claim.
+- Initial reference [CLAIM_REFERENCE_74DB46ABDF] did not come up; caller corrected it to [CLAIM_REFERENCE_3BFD240D33].
+- Caller provided [POSTCODE_9CBB8A3757].
+- Drying company finished last week; drying certificate was received on the 8th.
+- Claim handler has approved repair works up to €12,400.
+- Caller is working from home and said any day suits for contractor access.
+
+Next Steps:
+[ORGANIZATION_835AB6E045]: Pass caller availability on and instruct contractor.
+Other: Contractor should contact caller within the next 48 hours to arrange a start date.
+
+Property:
+Burst pipe damage repairs approved for replastering, painting, and replacing damaged flooring. Estimated repair duration is around 5 to 7 working days.",979,True,,,,,
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,2026-06-09T11:20:42.528802+00:00,"Caller: [CUSTOMER_B73F242A6D], claimant, inbound
+
+Subject:
+Claim status, repair estimate, hire car receipt recovery
+
+Executive Summary:
+[CUSTOMER_B73F242A6D] called to check claim [CLAIM_REFERENCE_B4908E8E0F] following the collision on January 2nd. [AGENT_278A1EC52B] advised the engineer attended the garage on the 6th of January and assessed the vehicle.
+- Repair estimate is €6,780 and the vehicle is economical to repair rather than write off.
+- Garage estimate is 8 working days once parts are received, with a 3 day wait on one panel.
+- [CUSTOMER_B73F242A6D] is paying for a hire car and has kept receipts.
+
+Next Steps:
+[ORGANIZATION_5CFDDAACB7]: Include hire car receipts when pursuing recovery once received.
+Other: [CUSTOMER_B73F242A6D] to email hire car receipts to [EMAIL_715836F0A1] with the reference number in the subject.
+
+Liability Summary:
+Agent stated the third party insurer has admitted liability.
+
+Vehicle Damage:
+Vehicle Status: Engineer assessed; economical to repair.
+Towage: None
+Car hire: [CUSTOMER_B73F242A6D] paying out of pocket; agent said this should be claimable back from the third party insurer.
+
+Injury:
+Treatment: [CUSTOMER_B73F242A6D] reported hurting their back in the crash; no treatment details discussed.",1245,True,,,,,
+31cbe016-d315-5e96-a355-21619b423821,2026-06-09T11:26:41.821178+00:00,"Caller: [THIRD_PARTY_93F434BC9A], third party insurer representative handling the claim, inbound
+
+Subject:
+Repair invoice acknowledgment and callback request for claim [CLAIM_REFERENCE_6D43928954]
+
+Executive Summary:
+[THIRD_PARTY_93F434BC9A] from [ORGANIZATION_F6DDC6120B], stated as the third party insurers, called [ORGANIZATION_835AB6E045] after being unable to reach [NAME_57580D3CC8] in the motor claims team.
+- Claim reference: [CLAIM_REFERENCE_6D43928954]; policyholder name provided: [NAME_B996CD22E2].
+- Caller said repair invoices had been sent twice with no acknowledgment for three weeks.
+- [AGENT_34442D00F9] could see one invoice received on 5 January for €4,200.
+- Caller said a supplementary invoice for €890 for additional parts should also be present; [AGENT_34442D00F9] could not see it on the system.
+- [AGENT_34442D00F9] gave [EMAIL_2986AD02D2] for resubmission and took callback details: [PHONE_48B0474A27], [EMAIL_5E196854AD].
+
+Next Steps:
+[ORGANIZATION_835AB6E045]: Flag the query for [NAME_57580D3CC8] and ask him to call [THIRD_PARTY_93F434BC9A] back.
+Other: [THIRD_PARTY_93F434BC9A] to resend the €890 supplementary invoice to [EMAIL_2986AD02D2] with the reference number in the subject line.
+
+Vehicle Damage:
+Vehicle Status: Repair invoice for €4,200 visible; supplementary €890 parts invoice not visible on system.
+Towage: None
+Car hire: None",1371,True,,,,,
+2f372513-2450-5564-85b2-b28c56c52029,2026-06-09T12:02:13.811188+00:00,"Caller: [CUSTOMER_7FAFA5755F], policyholder, inbound
+
+Subject:
+Roof damage claim stalled six weeks; assessor appointment cancelled without notice; formal complaint threatened.
+
+Executive Summary:
+[CUSTOMER_7FAFA5755F] called [ORGANIZATION_835AB6E045] for the fourth time regarding claim [CLAIM_REFERENCE_C2782C2A5F] with no progress on a roof damage assessment. The agent found an assessor appointment scheduled for 12 December was cancelled with no reason recorded and no notification sent. The property claims team was unavailable. The agent committed to adding an urgent note to the file and emailing the team manager to secure a same-day callback. The customer threatened a formal complaint if not contacted by 17:00.
+
+- Assessor appointment on 12 December cancelled; no reason recorded on file.
+- Customer took a day off work for the cancelled appointment.
+- Property protected only by a tarp; claim outstanding approximately six weeks.
+- Customer has called four times with no resolution.
+- Formal complaint threatened if no callback by 17:00 today.
+
+Next Steps:
+[ORGANIZATION_835AB6E045]: Agent to add urgent note to file and email property claims team manager; property claims team to call [CUSTOMER_7FAFA5755F] on their mobile and rebook assessor appointment.
+Other: None
+
+Property:
+Roof damage; temporary tarp in place. Assessor appointment (12 Dec) cancelled without notification or recorded reason. Assessment not yet completed.",1440,True,anthropic/claude-sonnet-4.6,openai/gpt-5.4,balanced,94.0,good
+2ce40e79-bd73-5752-8dd3-36d189900635,2026-06-09T12:08:01.713559+00:00,"Caller: [CUSTOMER_CCE460BC03], policyholder/claimant, inbound
+
+Subject:
+Claim reimbursement for customer-paid parts and garage payment status
+
+Executive Summary:
+[CUSTOMER_CCE460BC03] called about claim [CLAIM_REFERENCE_6F23C700D3] to ask about reimbursement for parts they paid for and when the garage would be paid. [ORGANIZATION_835AB6E045] advised the parts receipts totalling €478.50 had been approved and the payment was processed during the call after bank details [BANK_DETAIL_41BB2D7F2B] were confirmed.
+- Parts reimbursement of €478.50 is due in 3 to 5 working days.
+- The garage invoice is €3,150 and has been approved.
+- Garage payment is pending verification of the garage's bank details due to a query on the VAT number provided.
+- [ORGANIZATION_835AB6E045] said this is expected to be resolved by the end of the week, with payment to the garage expected early next week.
+
+Next Steps:
+[ORGANIZATION_835AB6E045]: Verify the garage's bank details/VAT query and issue garage payment.
+Other: [CUSTOMER_CCE460BC03] said they would let the garage know.",1060,True,openai/gpt-5.4,anthropic/claude-sonnet-4.6,claims_accuracy,96.0,good

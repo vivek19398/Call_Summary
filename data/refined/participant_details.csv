@@ -1,0 +1,21 @@
+call_id,participant_id,participant_role,relationship_to_claim,organization_token,is_agent,source_speaker_label_hash,participant_sequence
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,[AGENT_1D65E91F44],agent,insurance agent handling vehicle claim,[ORGANIZATION_835AB6E045],True,ffa35fe4af377b0e1da5fc999ab1cb2cb7ca0a1725edc32c6d17d6e195d25b48,1
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,[CUSTOMER_5D8BAD3E33],customer,claimant,Unknown,False,d4d1aab117c57cb08ea83465aa468f491802dcf8a8477f3b2195968ceb292384,2
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,[AGENT_5EEE551555],agent,claims agent,[ORGANIZATION_835AB6E045],True,0585e3c26ddcfd8e3514c204400375a531546d4bbb40a0dbb65970014eeca56e,1
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,[SOLICITOR_D72623D672],solicitor,solicitor for client Mr Thomas Reilly,[ORGANIZATION_8A54607EF5],False,8ae92710594daa4b06942fe06fe97ef27294f185f06c2a5cc8cf281441602970,2
+aefce1ed-9f92-563d-be77-4ab3449c18cb,[AGENT_4A3E252E6E],agent,claims handler,[ORGANIZATION_835AB6E045],True,269577d1a787dcf910bfeb8ed877acff5b5c0b10597c9a171e42a36b100332d0,1
+aefce1ed-9f92-563d-be77-4ab3449c18cb,[REPRESENTATIVE_9DB1AEE24B],representative,representative of the Farrells' insurer,[ORGANIZATION_40EF98F938],False,8fe2eba7d66c59d43c6a2537fe4f93df9e7f841e5d43911ac4a9a6808cddf4e6,2
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,[AGENT_5E330B49BD],agent,claims handler,[ORGANIZATION_835AB6E045],True,85f1192c9eccc4c9a1878b043618fe9dd8477a9ede0f9e0ca6c71b44b1e3ec49,1
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,[CUSTOMER_4D715C3136],customer,claimant,Unknown,False,ba691ba042bcedd9a61a36f5969026bc95859dccdc7e47f24e6bce35673baf2f,2
+558b8696-2905-529b-896c-f721eb2e8c66,[AGENT_2811D64AA4],agent,claims agent,[ORGANIZATION_835AB6E045],True,9825d72fa4a074d3b602d2e16871fe25d1ccc195dd2d7ed8498fcfaf7bdfe874,1
+558b8696-2905-529b-896c-f721eb2e8c66,[CUSTOMER_AC0A4C1EB2],customer,claimant,Unknown,False,ba691ba042bcedd9a61a36f5969026bc95859dccdc7e47f24e6bce35673baf2f,2
+2483912b-c398-5a42-9c96-6dad0afaa2cd,[AGENT_6B5F163200],agent,insurance representative handling claim enquiry,[ORGANIZATION_835AB6E045],True,0bcb421837ff1b3bd6ed25272efedda58251f024d50228fbfd6bf1d4780faca9,1
+2483912b-c398-5a42-9c96-6dad0afaa2cd,[CUSTOMER_C3A9E49507],customer,home insurance claimant,Unknown,False,ba691ba042bcedd9a61a36f5969026bc95859dccdc7e47f24e6bce35673baf2f,2
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,[AGENT_278A1EC52B],agent,claims handler,[ORGANIZATION_5CFDDAACB7],True,a08eac932b66d492da7bca2b3e9d79cd6f71c9d3c0e5541729f2352bd763efa1,1
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,[CUSTOMER_B73F242A6D],customer,claimant,Unknown,False,ba691ba042bcedd9a61a36f5969026bc95859dccdc7e47f24e6bce35673baf2f,2
+31cbe016-d315-5e96-a355-21619b423821,[AGENT_34442D00F9],agent,Pemberton Insurance representative,[ORGANIZATION_835AB6E045],True,c2c16c5eaddb07b808c5e7d16c9cad462e4ab3b4db756dc3f9b4c4a26d74dfa4,1
+31cbe016-d315-5e96-a355-21619b423821,[THIRD_PARTY_93F434BC9A],third_party,third party insurer representative handling the claim,[ORGANIZATION_F6DDC6120B],False,ba691ba042bcedd9a61a36f5969026bc95859dccdc7e47f24e6bce35673baf2f,2
+2f372513-2450-5564-85b2-b28c56c52029,[AGENT_5F34A5818A],agent,agent,[ORGANIZATION_835AB6E045],True,d6c5e6c614a539806977caa83f8909682da93696ab2ab2eb96584a8e983e6cc5,1
+2f372513-2450-5564-85b2-b28c56c52029,[CUSTOMER_7FAFA5755F],customer,claimant,Unknown,False,ba691ba042bcedd9a61a36f5969026bc95859dccdc7e47f24e6bce35673baf2f,2
+2ce40e79-bd73-5752-8dd3-36d189900635,[AGENT_910BE1E378],agent,claims handler,[ORGANIZATION_835AB6E045],True,0f6d79fda48d867d98b8881e102d96b7cef5d950a0edcd59a974bffdb7f74527,1
+2ce40e79-bd73-5752-8dd3-36d189900635,[CUSTOMER_CCE460BC03],customer,policyholder/claimant,Unknown,False,ba691ba042bcedd9a61a36f5969026bc95859dccdc7e47f24e6bce35673baf2f,2

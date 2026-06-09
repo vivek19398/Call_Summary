@@ -1,0 +1,227 @@
+call_id,content_id,sequence,timestamp,participant_id,participant_type,redacted_content,pii_token_count
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00001,1,00:02,[AGENT_5EEE551555],Internal,"[ORGANIZATION_835AB6E045] claims, [NAME_169598922D] speaking. How can I help?",2
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00002,2,00:05,[SOLICITOR_D72623D672],External,"Hello [NAME_169598922D], this is [NAME_D72623D672] calling from [OTHER_8A54607EF5].",3
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00003,3,00:10,[AGENT_5EEE551555],Internal,"Hello [NAME_ADC23F5E5B], how can I help you today?",1
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00004,4,00:13,[SOLICITOR_D72623D672],External,"I'm calling in relation to a claim involving our client, [NAME_1867EDA5AA]. Your reference is [CLAIM_REFERENCE_185AD44580].",2
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00005,5,00:22,[AGENT_5EEE551555],Internal,"Let me just pull that up. And just for verification, can you confirm the date of the incident?",0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00006,6,00:27,[SOLICITOR_D72623D672],External,"Yes, it was the [OTHER_E927E8AD19].",1
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00007,7,00:31,[AGENT_5EEE551555],Internal,"Thank you. Yes, I have the file here. How can I help?",0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00008,8,00:35,[SOLICITOR_D72623D672],External,We submitted medical reports two weeks ago and we're wondering if there's been any update on the assessment of [NAME_2E90980AD3]'s claim.,1
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00009,9,00:43,[AGENT_5EEE551555],Internal,"Let me check the notes. Yes, I can see the medical reports were received on the 28th of December. They're currently being reviewed by our medical â€¦ assessor.",0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00010,10,00:53,[SOLICITOR_D72623D672],External,Do you have a timeframe for when we might expect a response?,0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00011,11,00:57,[AGENT_5EEE551555],Internal,"Typically the medical review takes around 10 working days, so you should hear back within the next week or so.",0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00012,12,01:04,[SOLICITOR_D72623D672],External,That's helpful. Could you also confirm what the current reserve on the claim is?,0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00013,13,01:09,[AGENT_5EEE551555],Internal,"I'm afraid I can't disclose that information, but I can confirm that liability has been accepted and the claim is progressing.",0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00014,14,01:17,[SOLICITOR_D72623D672],External,"That's fine, I understand. One more thing - could you send any correspondence to our new address? We've moved offices.",0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00015,15,01:24,[AGENT_5EEE551555],Internal,"Of course, what's the new address?",0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00016,16,01:26,[SOLICITOR_D72623D672],External,It's [ADDRESS_9BE7EDBC37],1
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00017,17,01:35,[AGENT_5EEE551555],Internal,Let me read that back - [ADDRESS_6A4EA53A79].,1
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00018,18,01:42,[SOLICITOR_D72623D672],External,That's correct.,0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00019,19,01:43,[AGENT_5EEE551555],Internal,I've updated that now. Is there anything else I can help with?,0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00020,20,01:47,[SOLICITOR_D72623D672],External,"No, that's all for now. Thank you [NAME_169598922D].",1
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00021,21,01:49,[AGENT_5EEE551555],Internal,You're welcome. Goodbye.,0
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-00022,22,01:51,[SOLICITOR_D72623D672],External,Goodbye.,0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00001,1,00:01,[CUSTOMER_5D8BAD3E33],External,Hello?,0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00002,2,00:02,[AGENT_1D65E91F44],Internal,"Hi, is that [NAME_5D8BAD3E33]?",1
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00003,3,00:04,[CUSTOMER_5D8BAD3E33],External,"Yes, speaking.",0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00004,4,00:05,[AGENT_1D65E91F44],Internal,"Hi [NAME_2B2F6D3C03], this is [NAME_924B8BD182] calling from [ORGANIZATION_835AB6E045] about your vehicle claim. Just to let you know this call may be recorded for training purposes. Is now a good time?",3
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00005,5,00:13,[CUSTOMER_5D8BAD3E33],External,"Yes, that's fine.",0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00006,6,00:15,[AGENT_1D65E91F44],Internal,"Great. I'm calling with some good news. We've completed our assessment on your claim, reference [CLAIM_REFERENCE_28D0CC53E6], and I'm pleased to confirm we're approving the repair costs.",1
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00007,7,00:26,[CUSTOMER_5D8BAD3E33],External,"Oh wonderful, that's great news.",0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00008,8,00:28,[AGENT_1D65E91F44],Internal,"The approved amount is €2,340. Now you have two options - we can pay this directly to you, or we can pay the garage directly once the repairs are complete.",0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00009,9,00:38,[CUSTOMER_5D8BAD3E33],External,I think paying the garage directly would be easier actually.,0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00010,10,00:41,[AGENT_1D65E91F44],Internal,"No problem at all. Just let us know when you've booked it in and we'll arrange payment with them. The repair estimate allows for 3 days, so if you need a courtesy car during that time, let me know and I can arrange that through our partner.",0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00011,11,00:54,[CUSTOMER_5D8BAD3E33],External,"That would be helpful actually, yes please.",0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00012,12,00:57,[AGENT_1D65E91F44],Internal,"Perfect, I'll make a note of that. Once you have your repair date, just give us a call and we'll set everything up.",0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00013,13,01:03,[CUSTOMER_5D8BAD3E33],External,"Brilliant, thank you so much [NAME_924B8BD182].",1
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00014,14,01:05,[AGENT_1D65E91F44],Internal,You're very welcome. I'll send you a confirmation email with all the details. Is the email on file still [EMAIL_428D5656B8]?,1
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00015,15,01:13,[CUSTOMER_5D8BAD3E33],External,"Yes, that's correct.",0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00016,16,01:15,[AGENT_1D65E91F44],Internal,Great. Is there anything else I can help with?,0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00017,17,01:17,[CUSTOMER_5D8BAD3E33],External,"No, that's everything. Thanks again.",0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00018,18,01:19,[AGENT_1D65E91F44],Internal,"Take care, goodbye.",0
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-00019,19,01:20,[CUSTOMER_5D8BAD3E33],External,Bye bye.,0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00001,1,00:03,[AGENT_4A3E252E6E],Internal,"Good morning, [ORGANIZATION_835AB6E045] claims, [NAME_A6BE70D78C] speaking.",2
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00002,2,00:07,[REPRESENTATIVE_9DB1AEE24B],External,"Morning [NAME_A6BE70D78C], this is [NAME_9DB1AEE24B] calling from [ORGANIZATION_40EF98F938].",3
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00003,3,00:11,[AGENT_4A3E252E6E],Internal,"Hello [NAME_8107DEC100], how can I help?",1
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00004,4,00:13,[REPRESENTATIVE_9DB1AEE24B],External,We received a letter from yourselves regarding one of our policyholders in connection with an incident. Your reference is [CLAIM_REFERENCE_9E1B9D2DDC].,1
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00005,5,00:23,[AGENT_4A3E252E6E],Internal,"OK, let me pull that up. Just for verification, can you confirm the name of your policyholder?",0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00006,6,00:28,[REPRESENTATIVE_9DB1AEE24B],External,"Yes, our policyholders are [NAME_C5211D1A2C]. They own the dog â€¦ involved in the incident.",1
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00007,7,00:36,[AGENT_4A3E252E6E],Internal,Thank you. And the incident date?,0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00008,8,00:38,[REPRESENTATIVE_9DB1AEE24B],External,[OTHER_C4F5A6484F].,1
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00009,9,00:41,[AGENT_4A3E252E6E],Internal,"That's correct. Yes, we wrote to your clients asking about their insurance position.",0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00010,10,00:46,[REPRESENTATIVE_9DB1AEE24B],External,"Right. So just to understand the situation - your policyholder, a Mr... let me see... [NAME_B1BBBAF218], was walking the Farrells' dog when it bit someone, is that right?",1
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00011,11,00:58,[AGENT_4A3E252E6E],Internal,"Yes, that's our understanding. [NAME_7B445BA3B9] is a neighbour who was dog-sitting at the time.",1
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00012,12,01:04,[REPRESENTATIVE_9DB1AEE24B],External,OK. So I wanted to clarify what you're looking for. The Farrells have a household policy with us which includes personal liability cover.,0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00013,13,01:14,[AGENT_4A3E252E6E],Internal,That's what we wanted to establish. We're trying to determine if there's any dual insurance situation here or how liability might be â€¦ apportioned.,0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00014,14,01:23,[REPRESENTATIVE_9DB1AEE24B],External,"Well, from our perspective, the dog was in your policyholder's care and control at the time. The Farrells weren't even there.",0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00015,15,01:31,[AGENT_4A3E252E6E],Internal,"I understand your position. But as the dog owners, there may be some liability that attaches regardless of who was walking the dog at the time.",0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00016,16,01:40,[REPRESENTATIVE_9DB1AEE24B],External,That's something we'd need to look at. I'm not in a position to admit anything on behalf of our client today.,0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00017,17,01:46,[AGENT_4A3E252E6E],Internal,Of course. We're really just trying to understand the insurance position at this stage.,0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00018,18,01:51,[REPRESENTATIVE_9DB1AEE24B],External,"OK. Well, I can confirm the Farrells do have liability cover. There's no dangerous dog exclusion. But we'll need to take instructions from them on how they want to â€¦ proceed.",0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00019,19,02:02,[AGENT_4A3E252E6E],Internal,"That's helpful, thank you. Would you be able to send us confirmation in writing?",0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00020,20,02:07,[REPRESENTATIVE_9DB1AEE24B],External,I can send you a letter confirming we're on risk and investigating. But I'll need to speak to the Farrells first.,0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00021,21,02:14,[AGENT_4A3E252E6E],Internal,That would be great. Our address is on the letter we sent.,0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00022,22,02:18,[REPRESENTATIVE_9DB1AEE24B],External,"OK, I'll be in touch.",0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00023,23,02:20,[AGENT_4A3E252E6E],Internal,Thanks [NAME_8107DEC100]. Is there anything else?,1
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00024,24,02:22,[REPRESENTATIVE_9DB1AEE24B],External,"No, that's all for now.",0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00025,25,02:24,[AGENT_4A3E252E6E],Internal,"OK, goodbye.",0
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-00026,26,02:25,[REPRESENTATIVE_9DB1AEE24B],External,Bye.,0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00001,1,00:02,[AGENT_5E330B49BD],Internal,"[ORGANIZATION_835AB6E045], [NAME_9AEC61827F] speaking. How can I help?",2
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00002,2,00:05,[CUSTOMER_4D715C3136],External,"Hi, it's [NAME_4D715C3136]. I received a letter about a settlement offer on my claim?",1
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00003,3,00:11,[AGENT_5E330B49BD],Internal,"Hi [NAME_531EC01BAB]. Yes, let me pull up your file. Can you give me the reference number?",1
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00004,4,00:15,[CUSTOMER_4D715C3136],External,[CLAIM_REFERENCE_9A429F3635].,1
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00005,5,00:18,[AGENT_5E330B49BD],Internal,"Thank you. And just to confirm your identity, can you give me your date of birth and address?",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00006,6,00:23,[CUSTOMER_4D715C3136],External,[DATE_OF_BIRTH_AAC37BABA6]. [ADDRESS_107321272C].,2
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00007,7,00:28,[AGENT_5E330B49BD],Internal,"Perfect. Yes, I can see we've sent you a settlement offer for your vehicle claim. Did you have any questions about it?",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00008,8,00:35,[CUSTOMER_4D715C3136],External,"Well, the offer was for €8,750 for the write-off. I just wanted to check that's the full amount?",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00009,9,00:42,[AGENT_5E330B49BD],Internal,"Yes, that's the pre-accident value we've assessed, and there's no excess on your policy, so €8,750 is the full settlement amount.",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00010,10,00:51,[CUSTOMER_4D715C3136],External,"OK, that seems fair. I've looked at similar cars and that's about right.",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00011,11,00:56,[AGENT_5E330B49BD],Internal,Great. Are you happy to accept the offer?,0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00012,12,00:58,[CUSTOMER_4D715C3136],External,"Yes, I'd like to accept.",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00013,13,01:00,[AGENT_5E330B49BD],Internal,"Perfect. Now, under the Consumer Protection Code, I need to let you know that you have 10 days to consider this offer. However, if you're happy to proceed today, you can waive that cooling-off period and I can process the payment â€¦ immediately.",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00014,14,01:14,[CUSTOMER_4D715C3136],External,"Yes, I'm happy to waive the 10 days. I'd like to get it sorted.",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00015,15,01:18,[AGENT_5E330B49BD],Internal,"That's no problem. I'll just need you to confirm verbally that you're waiving the 10-day consideration period and accepting the settlement of €8,750.",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00016,16,01:27,[CUSTOMER_4D715C3136],External,"Yes, I confirm I'm waiving the 10-day period and I accept the €8,750 settlement.",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00017,17,01:33,[AGENT_5E330B49BD],Internal,"Thank you [NAME_531EC01BAB]. Let me just confirm your bank details for the payment. We have an account with [BANK_DETAIL_C99CD47B86], [BANK_DETAIL_8880EB5828], [BANK_DETAIL_5EFB4A75E8]?",4
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00018,18,01:45,[CUSTOMER_4D715C3136],External,"Yes, that's correct.",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00019,19,01:47,[AGENT_5E330B49BD],Internal,Perfect. I've processed that now. The payment will be in your account within 3 to 5 working days.,0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00020,20,01:53,[CUSTOMER_4D715C3136],External,"Brilliant, thank you so much.",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00021,21,01:55,[AGENT_5E330B49BD],Internal,You're welcome. Is there anything else I can help with?,0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00022,22,01:57,[CUSTOMER_4D715C3136],External,"No, that's everything.",0
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00023,23,01:58,[AGENT_5E330B49BD],Internal,"OK, take care [NAME_531EC01BAB]. Goodbye.",1
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-00024,24,02:00,[CUSTOMER_4D715C3136],External,Bye.,0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00001,1,00:02,[AGENT_2811D64AA4],Internal,"Good morning, [ORGANIZATION_835AB6E045] claims, [NAME_D7AA299964] speaking. How can I help?",2
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00002,2,00:06,[CUSTOMER_AC0A4C1EB2],External,"Hi there, my name is [NAME_AC0A4C1EB2]. I'm calling about a claim I submitted last week.",1
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00003,3,00:11,[AGENT_2811D64AA4],Internal,"Of course, can I take your claim reference number please?",0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00004,4,00:14,[CUSTOMER_AC0A4C1EB2],External,"Yes, it's [CLAIM_REFERENCE_90CCC246D4].",1
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00005,5,00:18,[AGENT_2811D64AA4],Internal,"Thank you. And just for data protection, can you confirm your date of birth and postcode?",0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00006,6,00:23,[CUSTOMER_AC0A4C1EB2],External,"Sure, it's [DATE_OF_BIRTH_8E36504F5F], and the postcode is [POSTCODE_B61B8DB9C5].",2
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00007,7,00:29,[AGENT_2811D64AA4],Internal,"Perfect, thank you [NAME_A87C5ACA11]. I can see your claim here for the water damage to your kitchen. How can I help today?",1
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00008,8,00:35,[CUSTOMER_AC0A4C1EB2],External,I just wanted to check on the status. I haven't heard anything since I submitted it.,0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00009,9,00:40,[AGENT_2811D64AA4],Internal,"Let me have a look for you. Right, I can see the claim was received on the 3rd of January and it's currently with our assessor. They should be in touch within the next 48 hours to arrange a visit.",0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00010,10,00:52,[CUSTOMER_AC0A4C1EB2],External,"Oh great, that's good to know. Do you know roughly how long the whole process takes?",0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00011,11,00:57,[AGENT_2811D64AA4],Internal,"Typically once the assessor has visited, we aim to have a decision within 5 working days. Then if approved, payment is usually within 3 to 5 days after that.",0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00012,12,01:07,[CUSTOMER_AC0A4C1EB2],External,"That's really helpful, thank you.",0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00013,13,01:09,[AGENT_2811D64AA4],Internal,Is there anything else I can help with today?,0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00014,14,01:11,[CUSTOMER_AC0A4C1EB2],External,"No, that's everything. Thanks very much.",0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00015,15,01:14,[AGENT_2811D64AA4],Internal,You're welcome. Have a lovely day. Goodbye.,0
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-00016,16,01:16,[CUSTOMER_AC0A4C1EB2],External,Bye.,0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00001,1,00:02,[AGENT_6B5F163200],Internal,"[ORGANIZATION_835AB6E045], [NAME_34DC36B266] speaking. How can I help?",2
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00002,2,00:05,[CUSTOMER_C3A9E49507],External,"Hi there, I'm calling about my home insurance claim. The reference is [CLAIM_REFERENCE_74DB46ABDF].",1
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00003,3,00:12,[AGENT_6B5F163200],Internal,"OK, let me find that. Can you give me your name please?",0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00004,4,00:15,[CUSTOMER_C3A9E49507],External,"Yes, it's [NAME_C3A9E49507].",1
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00005,5,00:17,[AGENT_6B5F163200],Internal,"Thank you [NAME_5A9EBCA776]. I'm just searching for that reference... hmm, it's not coming up. Can you double check the number for me?",1
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00006,6,00:25,[CUSTOMER_C3A9E49507],External,"Oh, hang on, let me look at the letter again... sorry, I've read it wrong. It's [CLAIM_REFERENCE_3BFD240D33]. I mixed up the last two â€¦ digits.",1
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00007,7,00:35,[AGENT_6B5F163200],Internal,"No problem, let me try that one. Yes, here it is. And just to verify, can you confirm your postcode?",0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00008,8,00:42,[CUSTOMER_C3A9E49507],External,[POSTCODE_9CBB8A3757].,1
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00009,9,00:45,[AGENT_6B5F163200],Internal,"Perfect, thank you. I can see your claim for the burst pipe damage. How can I help?",0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00010,10,00:50,[CUSTOMER_C3A9E49507],External,I just wanted to check when the repairs are going to start. The drying company finished last week but I haven't heard anything since.,0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00011,11,00:58,[AGENT_6B5F163200],Internal,"Let me have a look at the notes. OK, I can see the drying certificate was received on the 8th. Your claim handler has approved the repair works up to €12,400.",0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00012,12,01:10,[CUSTOMER_C3A9E49507],External,"Right, so what happens now?",0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00013,13,01:12,[AGENT_6B5F163200],Internal,Now we need to instruct the contractor. I can see a note here that we were waiting for your â€¦ availability. Are you able to be at the property to let them in?,0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00014,14,01:22,[CUSTOMER_C3A9E49507],External,"Yes, I'm working from home at the moment so any day suits me really.",0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00015,15,01:26,[AGENT_6B5F163200],Internal,Perfect. I'll pass that on and our contractor should be in touch within the next 48 hours to arrange a start date.,0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00016,16,01:33,[CUSTOMER_C3A9E49507],External,Great. Do you know how long the repairs usually take for this kind of thing?,0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00017,17,01:37,[AGENT_6B5F163200],Internal,"For the scope of work here - replastering, painting, and replacing the damaged flooring - I'd estimate around 5 to 7 working days.",0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00018,18,01:46,[CUSTOMER_C3A9E49507],External,"OK, that's not too bad. Thanks for your help.",0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00019,19,01:49,[AGENT_6B5F163200],Internal,No problem. Is there anything else?,0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00020,20,01:51,[CUSTOMER_C3A9E49507],External,"No, that's all.",0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00021,21,01:52,[AGENT_6B5F163200],Internal,"OK, take care. Bye.",0
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-00022,22,01:53,[CUSTOMER_C3A9E49507],External,Bye.,0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00001,1,00:02,[AGENT_278A1EC52B],Internal,"[ORGANIZATION_5CFDDAACB7], [NAME_3DBAEEBFBB] speaking.",2
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00002,2,00:05,[CUSTOMER_B73F242A6D],External,"Hi, I was in an accident last week and I need to check on my claim.",0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00003,3,00:09,[AGENT_278A1EC52B],Internal,Of course. Can I have your name and claim reference?,0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00004,4,00:12,[CUSTOMER_B73F242A6D],External,[NAME_B73F242A6D]. The reference is [CLAIM_REFERENCE_B4908E8E0F].,2
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00005,5,00:17,[AGENT_278A1EC52B],Internal,"Thank you [NAME_176C4D7087]. And just for security, your date of birth please?",1
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00006,6,00:21,[CUSTOMER_B73F242A6D],External,[DATE_OF_BIRTH_CFF897715B].,1
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00007,7,00:24,[AGENT_278A1EC52B],Internal,Perfect. I can see your claim here for the collision on January 2nd. How can I help?,0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00008,8,00:30,[CUSTOMER_B73F242A6D],External,I wanted to check if the engineer has been out to look at the car yet. I hurt my back in the crash so I've not been able to â€¦ drive to check on it myself.,0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00009,9,00:39,[AGENT_278A1EC52B],Internal,"I'm sorry to hear you were injured. Yes, I can see the engineer attended the garage on the 6th of January. They've assessed the damage.",0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00010,10,00:48,[CUSTOMER_B73F242A6D],External,"OK, and what's the verdict?",0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00011,11,00:50,[AGENT_278A1EC52B],Internal,"The repair estimate has come in at €6,780. Given the age and value of the vehicle, it's been deemed economical to repair rather than write off.",0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00012,12,01:00,[CUSTOMER_B73F242A6D],External,"Right, that's good I suppose. How long will the repairs take?",0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00013,13,01:04,[AGENT_278A1EC52B],Internal,The garage has estimated 8 working days once they receive the parts. There's a 3 day wait on one of the panels â€¦ apparently.,0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00014,14,01:12,[CUSTOMER_B73F242A6D],External,OK. And I'm paying for a hire car at the moment out of my own pocket. Will I get that back?,0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00015,15,01:18,[AGENT_278A1EC52B],Internal,"Yes, you should be able to claim that back from the third party insurer since they've admitted liability. Do you have receipts?",0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00016,16,01:25,[CUSTOMER_B73F242A6D],External,"Yeah, I've been keeping everything.",0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00017,17,01:27,[AGENT_278A1EC52B],Internal,Perfect. Send those through to us and we can include them when we pursue recovery.,0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00018,18,01:32,[CUSTOMER_B73F242A6D],External,Grand. Where do I send them?,0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00019,19,01:34,[AGENT_278A1EC52B],Internal,You can email them to [EMAIL_715836F0A1] with your reference number in the subject.,1
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00020,20,01:40,[CUSTOMER_B73F242A6D],External,"OK, I'll do that.",0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00021,21,01:42,[AGENT_278A1EC52B],Internal,Is there anything else I can help with?,0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00022,22,01:44,[CUSTOMER_B73F242A6D],External,"No, that's grand. Thanks.",0
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00023,23,01:46,[AGENT_278A1EC52B],Internal,Take care [NAME_176C4D7087]. Bye.,1
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-00024,24,01:47,[CUSTOMER_B73F242A6D],External,Bye.,0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00001,1,00:02,[AGENT_34442D00F9],Internal,"Good afternoon, [ORGANIZATION_835AB6E045], [NAME_90F94756F9] speaking.",2
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00002,2,00:05,[THIRD_PARTY_93F434BC9A],External,"Hi [NAME_90F94756F9], it's [NAME_93F434BC9A] here. I'm trying to get through to [NAME_57580D3CC8] in the motor claims team but the line keeps going to voicemail.",3
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00003,3,00:13,[AGENT_34442D00F9],Internal,"I'm sorry about that, [NAME_282016E7E7]. [NAME_57580D3CC8]'s in meetings this afternoon. Can I help at all or take a message?",2
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00004,4,00:19,[THIRD_PARTY_93F434BC9A],External,I really need to speak to him about a claim we're handling. Reference [CLAIM_REFERENCE_6D43928954].,1
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00005,5,00:27,[AGENT_34442D00F9],Internal,Let me just verify - can you confirm the policyholder name?,0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00006,6,00:30,[THIRD_PARTY_93F434BC9A],External,"Yes, it's [NAME_B996CD22E2].",1
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00007,7,00:33,[AGENT_34442D00F9],Internal,And your company name?,0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00008,8,00:35,[THIRD_PARTY_93F434BC9A],External,"I'm from [ORGANIZATION_F6DDC6120B], we're the third party insurers.",1
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00009,9,00:39,[AGENT_34442D00F9],Internal,"OK, I can see the file. What's the query about?",0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00010,10,00:42,[THIRD_PARTY_93F434BC9A],External,We've sent over the repair invoices twice now and haven't had any acknowledgment. It's been three weeks and our client is getting quite â€¦ frustrated.,0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00011,11,00:51,[AGENT_34442D00F9],Internal,"I apologise for that. Let me check the system... I can see one invoice received on the 5th of January for €4,200. Was there another one?",0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00012,12,01:01,[THIRD_PARTY_93F434BC9A],External,"Yes, there should be a supplementary invoice for €890 for additional parts that were needed.",0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00013,13,01:07,[AGENT_34442D00F9],Internal,I'm not seeing that one on the system. Could you resend it?,0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00014,14,01:11,[THIRD_PARTY_93F434BC9A],External,"Yes, I'll do that now. What email should I send it to?",0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00015,15,01:14,[AGENT_34442D00F9],Internal,Send it to [EMAIL_2986AD02D2] and put the reference number in the subject line.,1
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00016,16,01:20,[THIRD_PARTY_93F434BC9A],External,"OK, [EMAIL_2986AD02D2]. Got it.",1
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00017,17,01:24,[AGENT_34442D00F9],Internal,I'll flag this for [NAME_57580D3CC8] and ask him to call you back once he's out of meetings. What's the best number?,1
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00018,18,01:30,[THIRD_PARTY_93F434BC9A],External,Can he call me on my mobile? It's [PHONE_48B0474A27].,1
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00019,19,01:36,[AGENT_34442D00F9],Internal,[PHONE_48B0474A27]. And just in case he needs to email you?,1
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00020,20,01:41,[THIRD_PARTY_93F434BC9A],External,It's [EMAIL_5E196854AD],1
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00021,21,01:45,[AGENT_34442D00F9],Internal,Perfect. I'll make sure he gets the message today.,0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00022,22,01:48,[THIRD_PARTY_93F434BC9A],External,"Thanks [NAME_90F94756F9], I appreciate it.",1
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00023,23,01:50,[AGENT_34442D00F9],Internal,No problem. Have a good afternoon.,0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00024,24,01:52,[THIRD_PARTY_93F434BC9A],External,"You too, bye.",0
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-00025,25,01:53,[AGENT_34442D00F9],Internal,Bye.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00001,1,00:02,[AGENT_5F34A5818A],Internal,"[ORGANIZATION_835AB6E045] claims, [NAME_5F271881D0] speaking.",2
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00002,2,00:05,[CUSTOMER_7FAFA5755F],External,"Yes, hello. I need to speak to someone about my claim. This is the fourth time I've called.",0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00003,3,00:11,[AGENT_5F34A5818A],Internal,I'm sorry to hear that. Can I take your reference number?,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00004,4,00:14,[CUSTOMER_7FAFA5755F],External,It's [CLAIM_REFERENCE_C2782C2A5F]. My name is [NAME_7FAFA5755F].,2
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00005,5,00:19,[AGENT_5F34A5818A],Internal,Thank you Mrs [NAME_F323B64DF6]. Let me just verify - can you confirm your postcode?,1
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00006,6,00:23,[CUSTOMER_7FAFA5755F],External,"[POSTCODE_AFF930D0F6]. Look, I've been waiting six weeks for someone to come and assess the damage to my roof. Every time I call I'm told someone will call me back and no one ever does.",1
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00007,7,00:34,[AGENT_5F34A5818A],Internal,I do apologise for that. Let me look at your file and see what's happening.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00008,8,00:40,[AGENT_5F34A5818A],Internal,I can see here that an assessor was scheduled for the [DATE_E070385445] but... it looks like that was cancelled.,1
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00009,9,00:48,[CUSTOMER_7FAFA5755F],External,Cancelled? No one told me it was cancelled. I took a day off work to be there.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00010,10,00:53,[AGENT_5F34A5818A],Internal,"I'm really sorry, I can see there's no note here explaining why. That shouldn't have â€¦ happened.",0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00011,11,00:59,[CUSTOMER_7FAFA5755F],External,This is completely unacceptable. I've got a tarp on my roof and it's the middle of winter. I need this sorted.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00012,12,01:06,[AGENT_5F34A5818A],Internal,I completely understand your frustration. Unfortunately I don't have access to the assessor's diary from here to rebook it for you.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00013,13,01:14,[CUSTOMER_7FAFA5755F],External,Well who does?,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00014,14,01:16,[AGENT_5F34A5818A],Internal,That would be our property claims team. They're not available at the moment but I can â€¦,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00015,15,01:21,[CUSTOMER_7FAFA5755F],External,Not available? What do you mean not available?,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00016,16,01:24,[AGENT_5F34A5818A],Internal,They're in a team meeting until 3 o'clock. What I can do is flag this as urgent and make sure someone calls you back today.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00017,17,01:32,[CUSTOMER_7FAFA5755F],External,I've heard that before.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00018,18,01:34,[AGENT_5F34A5818A],Internal,I understand. I'm going to put a note on the file myself and email the team manager directly. I'll make sure this is followed up.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00019,19,01:42,[CUSTOMER_7FAFA5755F],External,Fine. But if I don't hear from someone by 5 o'clock I'm making a formal complaint.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00020,20,01:47,[AGENT_5F34A5818A],Internal,That's absolutely your right. Is this number the best one to reach you on?,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00021,21,01:51,[CUSTOMER_7FAFA5755F],External,"Yes, it's my mobile.",0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00022,22,01:53,[AGENT_5F34A5818A],Internal,OK. I do apologise again for the experience you've had. Someone will be in touch today.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00023,23,01:59,[CUSTOMER_7FAFA5755F],External,We'll see. Goodbye.,0
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-00024,24,02:01,[AGENT_5F34A5818A],Internal,Goodbye.,0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00001,1,00:02,[AGENT_910BE1E378],Internal,"[ORGANIZATION_835AB6E045] claims, [NAME_87D9E2575E] speaking. How can I help?",2
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00002,2,00:06,[CUSTOMER_CCE460BC03],External,"Hi, my name is [NAME_CCE460BC03]. I'm calling about my car insurance claim.",1
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00003,3,00:11,[AGENT_910BE1E378],Internal,"Of course, can I take your reference number?",0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00004,4,00:13,[CUSTOMER_CCE460BC03],External,It's [CLAIM_REFERENCE_6F23C700D3].,1
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00005,5,00:17,[AGENT_910BE1E378],Internal,"Thank you. And for data protection, can you confirm your date of birth?",0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00006,6,00:21,[CUSTOMER_CCE460BC03],External,[DATE_OF_BIRTH_33355E5820].,1
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00007,7,00:24,[AGENT_910BE1E378],Internal,"Perfect. How can I help today, [NAME_0346CB0223]?",1
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00008,8,00:27,[CUSTOMER_CCE460BC03],External,"Two things really. First, I paid for some parts myself because the garage needed them urgently and I was told I could claim them back. And second, I'm wondering when the garage is going to get paid because they keep asking me about it.",0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00009,9,00:40,[AGENT_910BE1E378],Internal,"OK, let me look into both of those for you. Just bear with me a moment.",0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00010,10,00:45,[AGENT_910BE1E378],Internal,"Right, so I can see here that you submitted receipts for parts totalling €478.50. That's been approved and I can actually process that payment to you today.",0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00011,11,00:56,[CUSTOMER_CCE460BC03],External,"Oh great, that would be brilliant.",0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00012,12,00:58,[AGENT_910BE1E378],Internal,I just need to confirm your bank details. We have an [BANK_DETAIL_41BB2D7F2B] - is that still correct?,1
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00013,13,01:05,[CUSTOMER_CCE460BC03],External,"Yes, that's the one.",0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00014,14,01:07,[AGENT_910BE1E378],Internal,Perfect. That'll be with you in 3 to 5 working days.,0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00015,15,01:10,[CUSTOMER_CCE460BC03],External,Great. And what about the garage payment?,0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00016,16,01:13,[AGENT_910BE1E378],Internal,"So the garage invoice is for €3,150 and that's been approved. We just need to verify their bank details - there was a query on the VAT number they provided.",0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00017,17,01:24,[CUSTOMER_CCE460BC03],External,"Right, OK. They've been asking me about it so I just wanted to be able to tell them something.",0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00018,18,01:29,[AGENT_910BE1E378],Internal,Completely understand. We're expecting to have that resolved by the end of the week and payment should go out early next week.,0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00019,19,01:36,[CUSTOMER_CCE460BC03],External,Perfect. I'll let them know.,0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00020,20,01:38,[AGENT_910BE1E378],Internal,Is there anything else I can help with?,0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00021,21,01:40,[CUSTOMER_CCE460BC03],External,"No, that covers it. Thanks very much.",0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00022,22,01:42,[AGENT_910BE1E378],Internal,You're welcome. Take care.,0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00023,23,01:44,[CUSTOMER_CCE460BC03],External,Bye.,0
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-00024,24,01:45,[AGENT_910BE1E378],Internal,Goodbye.,0

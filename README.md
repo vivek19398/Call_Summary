@@ -257,8 +257,10 @@ python -m flask --app main run --debug
 6. Review the summary, action items, findings, and LLM evaluation scores.
 
 The first processed call creates the local `data/` directory and writes the
-raw, refined, analysis, summary, and restricted CSV/Parquet tables. This
-directory is ignored by Git because it may contain sensitive runtime data.
+raw, refined, analysis, summary, and restricted CSV/Parquet tables. The
+repository includes pseudonymised demo files from the refined, analysis, and
+summary layers. Raw transcripts, restricted PII mappings, access-audit records,
+and runtime lock files remain excluded from Git.
 
 ### 8. Open the Demo Views
 

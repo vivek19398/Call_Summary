@@ -1,0 +1,33 @@
+call_id,topic_id,topic,subtopic,sentiment,outcome
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-topic-001,Vehicle claim,Repair costs approved,positive,resolved
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-topic-002,Claim payment,Garage direct payment selected,positive,pending
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-topic-003,Courtesy car,Customer requested courtesy car during repairs,positive,pending
+6c1d2c51-ee7d-57c2-8cf2-845f12106370,6c1d2c51-ee7d-57c2-8cf2-845f12106370-topic-004,Confirmation,Email address confirmed for follow-up,neutral,information_provided
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-topic-001,Claim update,Medical reports assessment timeframe,neutral,information_provided
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-topic-002,Claim information,Reserve disclosure request,neutral,resolved
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-topic-003,Claim information,Liability accepted and claim progressing,neutral,information_provided
+63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd,63e6d9b9-b0d7-514b-b425-1e71ce2d3dbd-topic-004,Correspondence,Solicitor office address update,positive,resolved
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-topic-001,Claim verification,Reference and incident details confirmed,neutral,resolved
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-topic-002,Insurance coverage,Household policy with personal liability cover and no dangerous dog exclusion,neutral,information_provided
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-topic-003,Liability,Potential apportionment between dog owners and dog-sitter,mixed,pending
+aefce1ed-9f92-563d-be77-4ab3449c18cb,aefce1ed-9f92-563d-be77-4ab3449c18cb-topic-004,Written confirmation,Henderson Insurance to confirm on risk and investigating after speaking to clients,neutral,pending
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-topic-001,Settlement offer,Vehicle write-off settlement acceptance,positive,resolved
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-topic-002,Consumer protection,10-day consideration period waiver,neutral,resolved
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-topic-003,Payment,Bank details confirmation and payment processing,positive,resolved
+73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf,73bb74ab-a0b8-5529-bcef-fe82f6e4f3cf-topic-004,Identity verification,Date of birth and address confirmation,neutral,resolved
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-topic-001,Claim status,Water damage claim assessor update,positive,information_provided
+558b8696-2905-529b-896c-f721eb2e8c66,558b8696-2905-529b-896c-f721eb2e8c66-topic-002,Claims process,Assessment and payment timescales,positive,information_provided
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-topic-001,Claim identification,Incorrect claim reference corrected,neutral,resolved
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-topic-002,Home insurance claim,Burst pipe damage repair status,neutral,information_provided
+2483912b-c398-5a42-9c96-6dad0afaa2cd,2483912b-c398-5a42-9c96-6dad0afaa2cd-topic-003,Repair scheduling,Contractor instruction and customer availability,positive,pending
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-topic-001,Claim status,Engineer assessment completed,neutral,information_provided
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-topic-002,Vehicle repair,Repair estimate and repair timeline,mixed,information_provided
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-topic-003,Hire car costs,Recovery from third party insurer,neutral,information_provided
+5a4d0e6a-1a6a-52e4-a6b8-ada72730716a,5a4d0e6a-1a6a-52e4-a6b8-ada72730716a-topic-004,Document submission,Receipts to be emailed with claim reference,neutral,resolved
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-topic-001,Motor claim,Repair invoices not acknowledged,mixed,pending
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-topic-002,Document submission,Supplementary invoice resend requested,neutral,information_provided
+31cbe016-d315-5e96-a355-21619b423821,31cbe016-d315-5e96-a355-21619b423821-topic-003,Callback request,Message for Michael in motor claims team,neutral,pending
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-topic-001,Claim Status Inquiry,Property Damage Assessment,negative,pending
+2f372513-2450-5564-85b2-b28c56c52029,2f372513-2450-5564-85b2-b28c56c52029-topic-002,Complaint,Poor Service,negative,escalated
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-topic-001,claim reimbursement,customer-paid parts refund,positive,resolved
+2ce40e79-bd73-5752-8dd3-36d189900635,2ce40e79-bd73-5752-8dd3-36d189900635-topic-002,garage payment,invoice payment status,neutral,pending
