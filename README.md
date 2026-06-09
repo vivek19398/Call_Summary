@@ -116,30 +116,195 @@ stable HMAC tokens such as `[CUSTOMER_...]`, `[NAME_...]`, and
 `[CLAIM_REFERENCE_...]`. This supports aggregate CRM metrics without exposing
 clear identities to analysts.
 
-## Setup
+## Local Installation and Run Guide
 
-Requires Python 3.11 or newer.
+### 1. Prerequisites
+
+Install the following before cloning the project:
+
+- Git
+- Python 3.11 or newer
+- An OpenRouter account and API key
+
+Confirm that Git and Python are available:
+
+```bash
+git --version
+python3 --version
+```
+
+On Windows, use `python --version` if `python3` is not available.
+
+### 2. Clone the Repository
+
+```bash
+git clone https://github.com/vivek19398/Call_Summary.git
+cd Call_Summary
+```
+
+### 3. Create a Virtual Environment
+
+macOS or Linux:
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+```
+
+Windows PowerShell:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+Windows Command Prompt:
+
+```bat
+python -m venv .venv
+.venv\Scripts\activate.bat
+```
+
+The terminal prompt should show `(.venv)` after activation.
+
+### 4. Install the Python Libraries
+
+Upgrade `pip`, then install the declared project requirements:
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+The main libraries include Flask, OpenAI/OpenRouter clients, LangChain
+integrations, pandas, PyArrow, cryptography, pytest, and Gunicorn.
+
+As an alternative, developers with `uv` installed can create the application
+environment from `pyproject.toml` and install the test runner with:
+
+```bash
+uv sync
+uv pip install pytest
+```
+
+### 5. Create the Environment File
+
+Copy the provided example:
+
+macOS or Linux:
+
+```bash
 cp .env.example .env
 ```
 
-For local development, configure at minimum:
+Windows PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Open `.env` and replace the API-key placeholder:
 
 ```dotenv
-OPENROUTER_API_KEY=sk-or-v1-your-key
+APP_ENV=development
+OPENROUTER_API_KEY=sk-or-v1-your-real-key
 OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
 OPENROUTER_MODEL=openai/gpt-5.4
 OPENROUTER_EVALUATOR_MODEL=google/gemini-2.5-flash
+SECRET_KEY=local-development-secret
+PII_HASH_KEY=local-development-hash-secret
+PII_ENCRYPTION_KEY=local-development-encryption-secret
+PRODUCT_OWNER_ACCESS_KEY=abc
+DATA_ROOT=data
 ```
 
-For production, set `APP_ENV=production` and configure independent strong
-values for `SECRET_KEY`, `PII_HASH_KEY`, `PII_ENCRYPTION_KEY`, and
-`PRODUCT_OWNER_ACCESS_KEY`. The application refuses to start if these values
-are missing.
+Only `OPENROUTER_API_KEY` must be replaced to run the local demo. Never commit
+the `.env` file; it is excluded by `.gitignore`.
+
+The generation and evaluation models use the same OpenRouter API key. The UI
+allows each model to be selected independently.
+
+### 6. Start the Flask Application
+
+Make sure the virtual environment is active, then run:
+
+```bash
+flask --app main run --debug
+```
+
+The terminal should report that the application is available at:
+
+```text
+http://127.0.0.1:5000
+```
+
+Open that address in a browser. Keep the terminal running while using the
+application. Stop the server with `Ctrl+C`.
+
+If the `flask` command is not found, use:
+
+```bash
+python -m flask --app main run --debug
+```
+
+### 7. Process the First Call
+
+1. Open `http://127.0.0.1:5000`.
+2. Select one of the bundled sample transcripts or paste a transcript.
+3. Choose the summary-generation model.
+4. Choose a separate evaluation model and evaluation profile.
+5. Select **Process call**.
+6. Review the summary, action items, findings, and LLM evaluation scores.
+
+The first processed call creates the local `data/` directory and writes the
+raw, refined, analysis, summary, and restricted CSV/Parquet tables. This
+directory is ignored by Git because it may contain sensitive runtime data.
+
+### 8. Open the Demo Views
+
+| View | Local URL |
+| --- | --- |
+| Call processor | `http://127.0.0.1:5000/` |
+| Product-owner view | `http://127.0.0.1:5000/product-owner?key=abc` |
+| CRM analytics | `http://127.0.0.1:5000/crm-analytics?key=abc` |
+| Model performance | `http://127.0.0.1:5000/crm-analytics?key=abc#model-performance` |
+| SQL workbench | `http://127.0.0.1:5000/sql-workbench?key=abc` |
+| Health check | `http://127.0.0.1:5000/health` |
+
+The query-string key is enabled only for the local demonstration. Production
+mode disables this access pattern.
+
+### 9. Verify the Installation
+
+Check the health endpoint:
+
+```bash
+curl http://127.0.0.1:5000/health
+```
+
+Run the automated test suite in a second terminal with the virtual environment
+active:
+
+```bash
+pytest -q
+```
+
+Tests use fake AI stages and do not consume OpenRouter credits.
+
+### 10. Production-Style Local Run
+
+For a production-style process on macOS or Linux:
+
+```bash
+gunicorn --workers 2 --bind 0.0.0.0:8000 main:app
+```
+
+Then open `http://127.0.0.1:8000`.
+
+Before using `APP_ENV=production`, configure independent strong values for
+`SECRET_KEY`, `PII_HASH_KEY`, `PII_ENCRYPTION_KEY`, and
+`PRODUCT_OWNER_ACCESS_KEY`. The application refuses to start in production if
+these values are missing.
 
 Generate a Fernet encryption key with:
 
@@ -147,25 +312,17 @@ Generate a Fernet encryption key with:
 python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"
 ```
 
-## Run
+### Common Setup Problems
 
-Development:
-
-```bash
-flask --app main run --debug
-```
-
-Production-style local process:
-
-```bash
-gunicorn --workers 2 --bind 0.0.0.0:8000 main:app
-```
-
-Health check:
-
-```bash
-curl http://127.0.0.1:5000/health
-```
+| Problem | Resolution |
+| --- | --- |
+| `OPENROUTER_API_KEY is not configured` | Add a valid key to `.env`, then restart Flask. |
+| AI request returns `401` | Confirm the OpenRouter key is valid and has no extra quotes or spaces. |
+| `flask: command not found` | Activate `.venv` and run `python -m pip install -r requirements.txt`. |
+| `No module named ...` | Confirm the virtual environment is active and reinstall the requirements. |
+| Parquet/PyArrow installation fails | Upgrade `pip` and use a supported 64-bit Python 3.11+ installation. |
+| Port 5000 is already in use | Run `flask --app main run --debug --port 5001`. |
+| Product-owner link returns unauthorized | Use the value configured in `PRODUCT_OWNER_ACCESS_KEY`. |
 
 ## Restricted Product-Owner View
 
