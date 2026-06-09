@@ -254,15 +254,29 @@ REFINED DATA:
         return result
 
     def _complete_json(self, system_prompt: str, user_prompt: str) -> dict[str, Any]:
-        content = self._request(system_prompt, user_prompt, json_mode=True)
-        cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", content.strip())
-        try:
-            result = json.loads(cleaned)
-        except json.JSONDecodeError as error:
-            raise AIServiceError("The AI service returned invalid JSON.") from error
-        if not isinstance(result, dict):
-            raise AIServiceError("The AI service returned an invalid JSON object.")
-        return result
+        prompts = (
+            user_prompt,
+            (
+                user_prompt
+                + "\n\nYour previous response could not be parsed. Return one "
+                "complete, compact JSON object only. Do not use Markdown fences, "
+                "commentary, or trailing text. Keep reasons and list items brief."
+            ),
+        )
+        last_error: json.JSONDecodeError | None = None
+        for prompt in prompts:
+            content = self._request(system_prompt, prompt, json_mode=True)
+            try:
+                result = _parse_json_object(content)
+            except json.JSONDecodeError as error:
+                last_error = error
+                continue
+            if not isinstance(result, dict):
+                raise AIServiceError(
+                    "The AI service returned an invalid JSON object."
+                )
+            return result
+        raise AIServiceError("The AI service returned invalid JSON.") from last_error
 
     def _complete_text(self, system_prompt: str, user_prompt: str) -> str:
         return self._request(system_prompt, user_prompt, json_mode=False)
@@ -300,3 +314,27 @@ REFINED DATA:
                     f"OpenRouter rejected the request ({error.status_code})."
                 ) from error
         raise AIServiceError("The AI service did not return a response.")
+
+
+def _parse_json_object(content: str) -> dict[str, Any]:
+    """Parse a JSON object even when a provider adds a short text wrapper."""
+    cleaned = re.sub(
+        r"^```(?:json)?\s*|\s*```$",
+        "",
+        content.strip(),
+        flags=re.IGNORECASE,
+    )
+    try:
+        result = json.loads(cleaned)
+    except json.JSONDecodeError as direct_error:
+        start = cleaned.find("{")
+        if start < 0:
+            raise direct_error
+        decoder = json.JSONDecoder()
+        try:
+            result, _end = decoder.raw_decode(cleaned[start:])
+        except json.JSONDecodeError:
+            raise direct_error
+    if not isinstance(result, dict):
+        raise json.JSONDecodeError("Expected a JSON object", cleaned, 0)
+    return result
