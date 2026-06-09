@@ -1,6 +1,11 @@
 import pytest
 
-from src.validators import clean_transcript, extract_action_items, validate_summary
+from src.validators import (
+    clean_model_output,
+    clean_transcript,
+    extract_action_items,
+    validate_summary,
+)
 
 
 VALID_SUMMARY = """Caller: Sam Jones, policyholder, inbound
@@ -23,6 +28,29 @@ def test_valid_summary_passes():
 
     assert result.is_valid
     assert result.issues == []
+
+
+def test_clean_model_output_normalizes_inline_gemini_sections():
+    gemini_summary = """**Caller:** Sam Jones, policyholder, inbound
+
+**Subject:** Request for a claim update
+
+### Executive Summary: Sam called about the claim payment.
+* Payment remains under review
+
+**Next Steps:** Brightbeam: Review the payment and update Sam
+**Other:** None"""
+
+    cleaned = clean_model_output(gemini_summary)
+
+    assert "Subject:\nRequest for a claim update" in cleaned
+    assert "Executive Summary:\nSam called about the claim payment." in cleaned
+    assert "Next Steps:\nBrightbeam: Review the payment and update Sam" in cleaned
+    assert validate_summary(cleaned).is_valid
+
+
+def test_clean_model_output_preserves_canonical_summary():
+    assert clean_model_output(VALID_SUMMARY) == VALID_SUMMARY
 
 
 def test_summary_over_character_limit_fails():

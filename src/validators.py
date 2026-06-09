@@ -12,6 +12,15 @@ CONDITIONAL_HEADERS = (
     "Injury:",
     "Property:",
 )
+SECTION_HEADERS = REQUIRED_HEADERS + CONDITIONAL_HEADERS
+INLINE_LABELS = (
+    "Caller:",
+    "Vehicle Status:",
+    "Towage:",
+    "Car hire:",
+    "Treatment:",
+    "Other:",
+)
 
 
 @dataclass(frozen=True)
@@ -38,6 +47,28 @@ def clean_model_output(value: str) -> str:
         cleaned = re.sub(r"^```(?:text|markdown)?\s*", "", cleaned)
         cleaned = re.sub(r"\s*```$", "", cleaned)
     cleaned = cleaned.replace("\r\n", "\n")
+    for header in SECTION_HEADERS:
+        label = re.escape(header)
+        cleaned = re.sub(
+            rf"(?im)^[ \t]*(?:#{{1,6}}[ \t]*)?(?:\*\*|__)?{label}"
+            rf"(?:\*\*|__)?[ \t]*(.*)$",
+            lambda match, canonical=header: (
+                f"{canonical}\n{match.group(1).strip()}"
+                if match.group(1).strip()
+                else canonical
+            ),
+            cleaned,
+        )
+    for label_text in INLINE_LABELS:
+        label = re.escape(label_text)
+        cleaned = re.sub(
+            rf"(?im)^[ \t]*(?:#{{1,6}}[ \t]*)?(?:\*\*|__)?{label}"
+            rf"(?:\*\*|__)?[ \t]*(.*)$",
+            lambda match, canonical=label_text: (
+                f"{canonical} {match.group(1).strip()}".rstrip()
+            ),
+            cleaned,
+        )
     cleaned = re.sub(r"^[•*]\s+", "- ", cleaned, flags=re.MULTILINE)
     return cleaned.strip()
 
