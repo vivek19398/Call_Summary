@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SQL Workbench</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <main class="sql-shell">
+      <header class="owner-header sql-header">
+        <div>
+          <div class="eyebrow">Brightbeam AI</div>
+          <h1>SQL workbench</h1>
+          <p>Explore approved CRM datasets with a read-only, Athena-style query interface.</p>
+        </div>
+        <div class="header-links">
+          <a class="back-link" href="{{ url_for('crm_analytics', key=demo_key or 'abc') }}">CRM analytics</a>
+          <a class="back-link" href="{{ url_for('product_owner', key=demo_key or 'abc') }}">Product-owner view</a>
+          <a class="back-link" href="{{ url_for('index') }}">Call processor</a>
+        </div>
+      </header>
+
+      {% if not authorized %}
+        <div class="error">Invalid demo key. Use <code>?key=abc</code>.</div>
+      {% else %}
+        <div class="sql-notice">
+          Read-only demo catalog. Raw transcripts and restricted identity mappings are intentionally excluded.
+        </div>
+
+        <section class="sql-workbench">
+          <aside class="catalog-panel">
+            <div class="catalog-heading">
+              <span class="section-label">Data catalog</span>
+              <h2>Tables</h2>
+            </div>
+            <div class="catalog-list">
+              {% for table in catalog %}
+                <details class="catalog-table" {% if loop.first %}open{% endif %}>
+                  <summary>
+                    <span>{{ table.name }}</span>
+                    <small>{{ table.row_count }}</small>
+                  </summary>
+                  <p>{{ table.description }}</p>
+                  {% if table.available %}
+                    <button class="catalog-preview" type="button" data-table="{{ table.name }}">
+                      Preview table
+                    </button>
+                    <ul>
+                      {% for column in table.columns %}
+                        <li><code>{{ column.name }}</code><span>{{ column.type }}</span></li>
+                      {% endfor %}
+                    </ul>
+                  {% else %}
+                    <div class="catalog-empty">Available after calls are processed.</div>
+                  {% endif %}
+                </details>
+              {% endfor %}
+            </div>
+          </aside>
+
+          <div class="query-panel">
+            <div class="query-toolbar">
+              <div>
+                <span class="section-label">Query editor</span>
+                <h2>Analytics workspace</h2>
+              </div>
+              <div class="query-actions">
+                <span class="query-shortcut">⌘ / Ctrl + Enter</span>
+                <button id="clear-query" class="quiet-button" type="button">Clear</button>
+                <button id="run-query" type="button">Run query</button>
+              </div>
+            </div>
+
+            <textarea id="sql-editor" class="sql-editor" spellcheck="false" aria-label="SQL query">SELECT *
+FROM refined_call_details
+ORDER BY start_time DESC
+LIMIT 25;</textarea>
+
+            <div id="sql-error" class="error" role="alert" hidden></div>
+
+            <section class="results-panel" aria-live="polite">
+              <div class="results-heading">
+                <div>
+                  <span class="section-label">Results</span>
+                  <h2>Query output</h2>
+                </div>
+                <span id="query-status">Run a query to inspect the data.</span>
+              </div>
+              <div id="results-empty" class="results-empty">
+                Results will appear here. Up to 500 rows are displayed.
+              </div>
+              <div id="results-wrap" class="table-wrap" hidden>
+                <table id="results-table" class="owner-table sql-results">
+                  <thead></thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </section>
+      {% endif %}
+    </main>
+
+    {% if authorized %}
+      <script>
+        window.SQL_WORKBENCH_CONFIG = {
+          queryUrl: {{ url_for("run_sql_query", key=demo_key)|tojson }}
+        };
+      </script>
+      <script src="{{ url_for('static', filename='sql_workbench.js') }}"></script>
+    {% endif %}
+  </body>
+</html>

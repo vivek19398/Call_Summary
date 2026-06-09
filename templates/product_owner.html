@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Product Owner View</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <main class="owner-shell">
+      <header class="owner-header">
+        <div>
+          <div class="eyebrow">Brightbeam AI</div>
+          <h1>Product-owner view</h1>
+          <p>Privileged CRM view with pseudonyms resolved to actual values.</p>
+        </div>
+        <div class="header-links">
+          <a class="back-link" href="{{ url_for('sql_workbench', key=demo_key or 'abc') }}">SQL workbench</a>
+          <a class="back-link" href="{{ url_for('crm_analytics', key=demo_key or 'abc') }}">CRM analytics</a>
+          <a class="back-link" href="{{ url_for('index') }}">Back to processor</a>
+        </div>
+      </header>
+
+      {% if not authorized %}
+        <div class="error">Invalid demo key. Use <code>?key=abc</code>.</div>
+      {% else %}
+        <div class="demo-warning">
+          Demo access only. The key is visible in the URL and must not be used as
+          a production authentication design.
+        </div>
+
+        {% if calls %}
+          <nav class="call-picker" aria-label="Processed calls">
+            {% for call in calls %}
+              <a
+                class="{% if call.call_id == selected_call_id %}selected{% endif %}"
+                href="{{ url_for('product_owner', key=demo_key, call_id=call.call_id) }}"
+              >{{ call.call_id }}</a>
+            {% endfor %}
+          </nav>
+        {% endif %}
+
+        {% if not_found %}
+          <div class="error">The requested call was not found.</div>
+        {% elif not selected_call_id %}
+          <div class="empty-owner">
+            {% if calls %}
+              Select a processed call to inspect its analytics and identity mapping.
+            {% else %}
+              Process a call first, then return to this page.
+            {% endif %}
+          </div>
+        {% else %}
+          <section class="owner-grid">
+            <article class="data-card wide">
+              <h2>Summary</h2>
+              <pre>{{ call_data.summary[0].summary if call_data.summary else "No summary" }}</pre>
+            </article>
+
+            {% for title, key in [
+              ("PII Mapping", "pii_mapping"),
+              ("Participants", "participants"),
+              ("Topics", "topics"),
+              ("Findings", "findings"),
+              ("Agent Performance", "agent_performance"),
+              ("Summary Evaluations", "summary_evaluations"),
+              ("Resolved Content", "content")
+            ] %}
+              <article class="data-card {% if key == 'content' %}wide{% endif %}">
+                <h2>{{ title }}</h2>
+                <div class="table-wrap">
+                  {% set rows = call_data.get(key, []) %}
+                  {% if rows %}
+                    <table class="owner-table">
+                      <thead>
+                        <tr>
+                          {% for column in rows[0].keys() %}
+                            <th>{{ column.replace("_", " ") }}</th>
+                          {% endfor %}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {% for row in rows %}
+                          <tr>
+                            {% for value in row.values() %}
+                              <td>{{ value }}</td>
+                            {% endfor %}
+                          </tr>
+                        {% endfor %}
+                      </tbody>
+                    </table>
+                  {% else %}
+                    <div class="empty-owner">No records.</div>
+                  {% endif %}
+                </div>
+              </article>
+            {% endfor %}
+          </section>
+        {% endif %}
+      {% endif %}
+    </main>
+  </body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CRM Analytics</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <main class="analytics-shell">
+      <header class="owner-header">
+        <div>
+          <div class="eyebrow">Brightbeam AI</div>
+          <h1>CRM analytics</h1>
+          <p>Operational call trends, agent performance, and quality concerns.</p>
+        </div>
+        <div class="header-links">
+          <a class="back-link" href="{{ url_for('sql_workbench', key=demo_key or 'abc') }}">SQL workbench</a>
+          <a class="back-link" href="{{ url_for('product_owner', key=demo_key or 'abc') }}">Product-owner view</a>
+          <a class="back-link" href="{{ url_for('index') }}">Call processor</a>
+        </div>
+      </header>
+
+      {% if not authorized %}
+        <div class="error">Invalid demo key. Use <code>?key=abc</code>.</div>
+      {% elif not analytics.has_data %}
+        <div class="empty-owner">Process calls first to populate CRM analytics.</div>
+      {% else %}
+        <section class="kpi-grid" aria-label="CRM key metrics">
+          <article><span>Total calls</span><strong>{{ analytics.kpis.total_calls }}</strong></article>
+          <article><span>Average call length</span><strong>{{ analytics.kpis.average_duration }}</strong></article>
+          <article><span>Resolution rate</span><strong>{{ analytics.kpis.resolution_rate }}%</strong></article>
+          <article><span>Average agent score</span><strong>{{ analytics.kpis.average_agent_score }}</strong></article>
+          <article><span>High-risk findings</span><strong>{{ analytics.kpis.high_risk_findings }}</strong></article>
+          <article><span>Valid summaries</span><strong>{{ analytics.kpis.valid_summary_rate }}%</strong></article>
+          <article><span>Average summary evaluation</span><strong>{{ analytics.kpis.average_summary_evaluation }}</strong></article>
+        </section>
+
+        <section class="analytics-grid">
+          <article id="model-performance" class="analytics-card wide">
+            <div class="card-heading">
+              <div>
+                <span class="section-label">LLM evaluation</span>
+                <h2>Model comparison</h2>
+              </div>
+              <span class="card-note">Generator and evaluator combinations across saved runs</span>
+            </div>
+            <div class="table-wrap">
+              {% if analytics.model_evaluations %}
+                <table class="owner-table">
+                  <thead>
+                    <tr>
+                      <th>Generation model</th>
+                      <th>Evaluator model</th>
+                      <th>Profile</th>
+                      <th>Runs</th>
+                      <th>Average</th>
+                      <th>Good rate</th>
+                      <th>Grounded</th>
+                      <th>Critical facts</th>
+                      <th>Actions</th>
+                      <th>Privacy</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {% for evaluation in analytics.model_evaluations %}
+                      <tr>
+                        <td>
+                          <strong>{{ evaluation.generation_model }}</strong>
+                          {% if evaluation.generation_model == "~openai/gpt-latest" %}
+                            <span class="legacy-model-note">Legacy alias; exact model unknown</span>
+                          {% endif %}
+                        </td>
+                        <td>
+                          {{ evaluation.evaluator_model }}
+                          {% if evaluation.evaluator_model == "~openai/gpt-latest" %}
+                            <span class="legacy-model-note">Legacy alias; exact model unknown</span>
+                          {% endif %}
+                        </td>
+                        <td>{{ evaluation.profile.replace("_", " ")|title }}</td>
+                        <td>{{ evaluation.run_count }}</td>
+                        <td><span class="score-pill {% if evaluation.average_score >= 85 %}good{% elif evaluation.average_score < 65 %}risk{% endif %}">{{ evaluation.average_score }}</span></td>
+                        <td>{{ evaluation.good_rate }}%</td>
+                        <td>{{ evaluation.groundedness_score }}</td>
+                        <td>{{ evaluation.critical_facts_score }}</td>
+                        <td>{{ evaluation.action_accuracy_score }}</td>
+                        <td>{{ evaluation.privacy_score }}</td>
+                      </tr>
+                    {% endfor %}
+                  </tbody>
+                </table>
+              {% else %}
+                <div class="empty-owner">Process a call to create the first model evaluation.</div>
+              {% endif %}
+            </div>
+          </article>
+
+          <article class="analytics-card wide">
+            <div class="card-heading">
+              <div>
+                <span class="section-label">Performance</span>
+                <h2>Agent leaderboard</h2>
+              </div>
+              <span class="card-note">Composite of empathy, clarity, compliance and resolution</span>
+            </div>
+            <div class="table-wrap">
+              <table class="owner-table performance-table">
+                <thead>
+                  <tr>
+                    <th>Rank</th>
+                    <th>Agent</th>
+                    <th>Calls</th>
+                    <th>Overall</th>
+                    <th>Empathy</th>
+                    <th>Clarity</th>
+                    <th>Compliance</th>
+                    <th>Resolution</th>
+                    <th>Strength</th>
+                    <th>Coaching area</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for agent in analytics.agents %}
+                    <tr>
+                      <td class="rank">{{ loop.index }}</td>
+                      <td><strong>{{ agent.agent_name }}</strong></td>
+                      <td>{{ agent.call_count }}</td>
+                      <td><span class="score-pill {% if agent.overall_score >= 85 %}good{% elif agent.overall_score < 70 %}risk{% endif %}">{{ agent.overall_score }}</span></td>
+                      <td>{{ agent.empathy_score }}</td>
+                      <td>{{ agent.clarity_score }}</td>
+                      <td>{{ agent.compliance_score }}</td>
+                      <td>{{ agent.resolution_score }}</td>
+                      <td>{{ agent.top_strength }}</td>
+                      <td>{{ agent.coaching_area }}</td>
+                    </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="analytics-card">
+            <div class="card-heading">
+              <div>
+                <span class="section-label">Demand</span>
+                <h2>Top call topics</h2>
+              </div>
+            </div>
+            <div class="topic-list">
+              {% for topic in analytics.topics %}
+                <div class="topic-row">
+                  <div class="topic-meta">
+                    <strong>{{ topic.topic }}</strong>
+                    <span>{{ topic.call_count }} calls · {{ topic.average_duration }} · {{ topic.top_outcome }}</span>
+                  </div>
+                  <div class="bar-track">
+                    <span style="width: {{ (topic.call_count * 100 / analytics.max_topic_count)|round }}%"></span>
+                  </div>
+                </div>
+              {% endfor %}
+            </div>
+          </article>
+
+          <article class="analytics-card">
+            <div class="card-heading">
+              <div>
+                <span class="section-label">Attention</span>
+                <h2>Areas of concern</h2>
+              </div>
+            </div>
+            <div class="concern-list">
+              {% if analytics.concerns %}
+                {% for concern in analytics.concerns %}
+                  <div class="concern-item">
+                    <span class="severity {{ concern.severity }}">{{ concern.severity }}</span>
+                    <div>
+                      <strong>{{ concern.category.replace("_", " ")|title }} · {{ concern.agent }}</strong>
+                      <p>{{ concern.evidence }}</p>
+                      <small>{{ concern.recommended_action }}</small>
+                    </div>
+                  </div>
+                {% endfor %}
+              {% else %}
+                <div class="empty-owner">No material concerns identified.</div>
+              {% endif %}
+            </div>
+          </article>
+
+          <article class="analytics-card wide">
+            <div class="card-heading">
+              <div>
+                <span class="section-label">Operations</span>
+                <h2>Call activity</h2>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="owner-table">
+                <thead>
+                  <tr>
+                    <th>Start</th>
+                    <th>Direction</th>
+                    <th>Duration</th>
+                    <th>Agent</th>
+                    <th>Topics</th>
+                    <th>Agent score</th>
+                    <th>Findings</th>
+                    <th>Detail</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for call in analytics.calls %}
+                    <tr>
+                      <td>{{ call.start_time }}</td>
+                      <td>{{ call.direction }}</td>
+                      <td>{{ call.duration }}</td>
+                      <td>{{ call.agent }}</td>
+                      <td>{{ call.topics }}</td>
+                      <td>{{ call.agent_score }}</td>
+                      <td>{{ call.finding_count }}</td>
+                      <td><a class="table-link" href="{{ url_for('product_owner', key=demo_key, call_id=call.call_id) }}">Open</a></td>
+                    </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+      {% endif %}
+    </main>
+  </body>
+</html>

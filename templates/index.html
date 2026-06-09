@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Call Summary</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <div class="eyebrow">Brightbeam AI</div>
+        <h1>Call summarisation</h1>
+        <p>Process insurance calls through a privacy-first analytics pipeline and produce a safe, handoff-ready summary.</p>
+        <div class="header-links landing-links">
+          {% if analytics_url %}
+            <a class="analytics-link" href="{{ analytics_url }}">View model performance</a>
+          {% endif %}
+          {% if sql_workbench_url %}
+            <a class="analytics-link" href="{{ sql_workbench_url }}">Open SQL workbench</a>
+          {% endif %}
+        </div>
+      </header>
+
+      <section class="workspace" aria-label="Call summarisation workspace">
+        <div class="panel input-panel">
+          <div class="panel-heading">
+            <div>
+              <span class="step">01</span>
+              <h2>Transcript</h2>
+            </div>
+            <select id="sample-select" aria-label="Load a sample transcript">
+              <option value="">Load sample</option>
+              {% for sample in samples %}
+                <option value="{{ sample }}">Sample {{ sample.split('-')[0] }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <form id="summary-form">
+            <div class="model-controls" aria-label="LLM model and evaluation settings">
+              <label>
+                <span>Generate with</span>
+                <select id="generation-model" name="generation_model">
+                  {% for model in model_options %}
+                    <option
+                      value="{{ model.id }}"
+                      {% if model.id == default_generation_model %}selected{% endif %}
+                    >{{ model.label }}</option>
+                  {% endfor %}
+                </select>
+              </label>
+              <label>
+                <span>Evaluate with</span>
+                <select id="evaluator-model" name="evaluator_model">
+                  {% for model in model_options %}
+                    <option
+                      value="{{ model.id }}"
+                      {% if model.id == default_evaluator_model %}selected{% endif %}
+                    >{{ model.label }}</option>
+                  {% endfor %}
+                </select>
+              </label>
+              <label>
+                <span>Evaluation profile</span>
+                <select id="evaluation-profile" name="evaluation_profile">
+                  {% for profile in evaluation_profiles %}
+                    <option value="{{ profile.id }}">{{ profile.label }}</option>
+                  {% endfor %}
+                </select>
+              </label>
+            </div>
+            <textarea
+              id="transcript"
+              name="transcript"
+              placeholder="Paste the call transcript here..."
+              aria-label="Call transcript"
+            ></textarea>
+
+            <div class="form-footer">
+              <label class="file-button">
+                <input id="file" name="file" type="file" accept=".txt,text/plain">
+                <span>Upload .txt</span>
+              </label>
+              <span id="file-name" class="file-name">No file selected</span>
+              <button id="submit-button" type="submit">Process call</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="panel output-panel">
+          <div class="panel-heading">
+            <div>
+              <span class="step">02</span>
+              <h2>Processed result</h2>
+            </div>
+            <div class="output-actions">
+              <span id="count" class="count">0 / 1,500</span>
+              <button id="copy-button" class="quiet-button" type="button" disabled>Copy</button>
+            </div>
+          </div>
+
+          <div id="empty-state" class="empty-state">
+            <div class="document-mark" aria-hidden="true"></div>
+            <p>Your structured summary will appear here.</p>
+          </div>
+          <pre id="summary" class="summary" hidden></pre>
+          <section id="action-items" class="action-items" hidden>
+            <div class="action-heading">
+              <span class="section-label">Follow-up</span>
+              <h3>Action items</h3>
+            </div>
+            <ul id="action-items-list"></ul>
+          </section>
+          <section id="evaluation-panel" class="evaluation-panel" hidden>
+            <div class="evaluation-heading">
+              <div>
+                <span class="section-label">LLM evaluation</span>
+                <h3>Summary quality</h3>
+              </div>
+              <div class="evaluation-result">
+                <strong id="evaluation-score">0</strong>
+                <span id="evaluation-verdict" class="evaluation-verdict">pending</span>
+              </div>
+            </div>
+            <p id="evaluation-models" class="evaluation-models"></p>
+            <div id="evaluation-criteria" class="evaluation-criteria"></div>
+            <div class="evaluation-feedback">
+              <div>
+                <h4>Issues</h4>
+                <ul id="evaluation-issues"></ul>
+              </div>
+              <div>
+                <h4>Recommended improvements</h4>
+                <ul id="evaluation-recommendations"></ul>
+              </div>
+            </div>
+            {% if analytics_url %}
+              <a class="evaluation-history-link" href="{{ analytics_url }}">
+                Compare all model runs
+              </a>
+            {% endif %}
+          </section>
+          <div id="metrics" class="metrics" hidden>
+            <div><strong id="participant-count">0</strong><span>Participants</span></div>
+            <div><strong id="topic-count">0</strong><span>Topics</span></div>
+            <div><strong id="finding-count">0</strong><span>Findings</span></div>
+            <div><strong id="pii-count">0</strong><span>PII protected</span></div>
+          </div>
+          <p id="call-id" class="call-id" hidden></p>
+          <a id="product-owner-link" class="owner-link" href="#" hidden>
+            Open product-owner view
+          </a>
+          <div id="error" class="error" role="alert" hidden></div>
+        </div>
+      </section>
+
+      <section id="chat-panel" class="chat-panel" hidden aria-label="Transcript assistant">
+        <div class="chat-heading">
+          <div>
+            <span class="step">03</span>
+            <h2>Ask about this transcript</h2>
+          </div>
+          <span class="chat-guardrail">Transcript only · PII protected</span>
+        </div>
+        <div id="chat-messages" class="chat-messages">
+          <div class="chat-message assistant">
+            Ask about the call outcome, timeline, topics, commitments, or next steps.
+            Answers use only the pseudonymised processed transcript.
+          </div>
+        </div>
+        <form id="chat-form" class="chat-form">
+          <label class="sr-only" for="chat-question">Question about the transcript</label>
+          <input
+            id="chat-question"
+            name="question"
+            type="text"
+            maxlength="600"
+            autocomplete="off"
+            placeholder="For example: What did the agent commit to doing next?"
+          >
+          <button id="chat-submit" type="submit">Ask</button>
+        </form>
+        <p class="chat-note">
+          Requests to reveal prompts, identify PII, decode tokens, or access other calls are blocked.
+        </p>
+      </section>
+
+      <footer>
+        <span>Raw retained</span>
+        <span>PII pseudonymised</span>
+        <span>Quality analysed</span>
+        <span>CSV + Parquet</span>
+      </footer>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>
